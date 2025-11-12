@@ -1,0 +1,7 @@
+- Update app title from 'Countdown Timer' to 'Resume Builder'.
+- Rename classes: CountdownApp to ResumeBuilderApp, CountdownHome to ResumeBuilderHome.
+- Remove timer-related variables (_initial, _remaining, _timer, _isRunning, controllers for minutes/seconds, timer methods like _start, _pause, _reset, _onFinish, _formatDuration, _progress, _setPreset).
+- Add data models: Classes for PersonalInfo (name, email, phone), Education (school, degree, year), Experience (job, company, duration), Skills (list of strings).
+- Refactor UI: Remove circular progress indicator, timer display, input controls for time, presets, and control buttons. Add sections with TextFields for personal info, ListViews for education/experience with add buttons, TextField for skills.
+- Add a preview section at the bottom to display the resume in a simple format.
+- Update footer text to something relevant.
